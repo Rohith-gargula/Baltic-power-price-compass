@@ -1,0 +1,193 @@
+{
+    "project": "Baltic Power Price Compass",
+    "task": "Day-ahead electricity price forecasting",
+    "timezone": "Europe/Riga",
+    "markets": [
+        "EE",
+        "LT",
+        "LV"
+    ],
+    "source_file": "data\\processed\\energy_weather_hourly.csv",
+    "output_file": "data\\processed\\day_ahead_forecasting_dataset.csv",
+    "source_observations": 78981,
+    "forecast_observations": 78408,
+    "forecast_dataset_columns": 30,
+    "unique_delivery_dates": 1089,
+    "date_range": {
+        "start": "2023-12-13",
+        "end": "2026-12-05"
+    },
+    "market_summary": [
+        {
+            "zone": "EE",
+            "source_observations": 26327,
+            "forecast_observations": 26136,
+            "complete_delivery_dates_in_source": 1098
+        },
+        {
+            "zone": "LT",
+            "source_observations": 26327,
+            "forecast_observations": 26136,
+            "complete_delivery_dates_in_source": 1098
+        },
+        {
+            "zone": "LV",
+            "source_observations": 26327,
+            "forecast_observations": 26136,
+            "complete_delivery_dates_in_source": 1098
+        }
+    ],
+    "feature_columns": [
+        "last_known_price",
+        "lag_24_hours_ago",
+        "lag_168_hours_ago",
+        "rolling_24_mean",
+        "rolling_24_std",
+        "rolling_24_min",
+        "rolling_24_max",
+        "rolling_168_mean",
+        "rolling_168_std",
+        "rolling_168_min",
+        "rolling_168_max",
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos",
+        "utc_offset_minutes"
+    ],
+    "baseline_columns": [
+        "baseline_persistence",
+        "baseline_seasonal_naive"
+    ],
+    "lag_definition": {
+        "lag_24_hours_ago": "Price exactly 24 elapsed UTC hours before target timestamp.",
+        "lag_168_hours_ago": "Price exactly 168 elapsed UTC hours before target timestamp."
+    },
+    "rolling_feature_definition": "Rolling statistics are calculated from the latest 24 or 168 observations strictly before the target delivery date.",
+    "target_definition": "Electricity price in EUR/MWh for the target local delivery hour.",
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "split_summary": {
+        "train": {
+            "observations": 54864,
+            "delivery_dates": 762,
+            "markets": [
+                "EE",
+                "LT",
+                "LV"
+            ],
+            "start_date": "2023-12-13",
+            "end_date": "2026-01-12",
+            "target_mean": 85.66033614938758,
+            "target_min": -23.58,
+            "target_max": 1896.0
+        },
+        "validation": {
+            "observations": 11733,
+            "delivery_dates": 163,
+            "markets": [
+                "EE",
+                "LT",
+                "LV"
+            ],
+            "start_date": "2026-01-13",
+            "end_date": "2026-06-24",
+            "target_mean": 96.90549433222535,
+            "target_min": -13.5475,
+            "target_max": 614.4575
+        },
+        "test": {
+            "observations": 11811,
+            "delivery_dates": 164,
+            "markets": [
+                "EE",
+                "LT",
+                "LV"
+            ],
+            "start_date": "2026-06-25",
+            "end_date": "2026-12-05",
+            "target_mean": 109.51507493014985,
+            "target_min": -0.2225,
+            "target_max": 708.4074999999999
+        }
+    },
+    "data_quality": {
+        "missing_feature_values": 0,
+        "infinite_feature_values": 0,
+        "duplicate_market_target_timestamps": 0,
+        "persistence_baseline_valid": true,
+        "168_hour_baseline_valid": true,
+        "chronological_split_valid": true
+    },
+    "delivery_day_hours": [
+        {
+            "zone": "EE",
+            "delivery_day_hours": 23,
+            "observations": 69
+        },
+        {
+            "zone": "EE",
+            "delivery_day_hours": 24,
+            "observations": 25992
+        },
+        {
+            "zone": "EE",
+            "delivery_day_hours": 25,
+            "observations": 75
+        },
+        {
+            "zone": "LT",
+            "delivery_day_hours": 23,
+            "observations": 69
+        },
+        {
+            "zone": "LT",
+            "delivery_day_hours": 24,
+            "observations": 25992
+        },
+        {
+            "zone": "LT",
+            "delivery_day_hours": 25,
+            "observations": 75
+        },
+        {
+            "zone": "LV",
+            "delivery_day_hours": 23,
+            "observations": 69
+        },
+        {
+            "zone": "LV",
+            "delivery_day_hours": 24,
+            "observations": 25992
+        },
+        {
+            "zone": "LV",
+            "delivery_day_hours": 25,
+            "observations": 75
+        }
+    ],
+    "skipped_market_days": {
+        "incomplete_days": 6,
+        "insufficient_history_days": 21
+    },
+    "skipped_target_hours_due_to_missing_lags": 0,
+    "weather_features_used": false,
+    "notes": [
+        "Negative electricity prices are retained.",
+        "Only complete local delivery days are included.",
+        "DST transition days may contain 23 or 25 hours.",
+        "UTC timestamps are used to identify lag observations.",
+        "The model dataset excludes future weather observations.",
+        "The chronological split is based on delivery dates.",
+        "The 168-hour benchmark is an elapsed-hour weekly-naive baseline."
+    ]
+}

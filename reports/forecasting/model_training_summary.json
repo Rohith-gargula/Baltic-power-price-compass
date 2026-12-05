@@ -1,0 +1,178 @@
+{
+    "project": "Baltic Power Price Compass",
+    "task": "Day-ahead electricity price forecasting",
+    "target": "target_price_eur_mwh",
+    "markets": [
+        "EE",
+        "LT",
+        "LV"
+    ],
+    "features": [
+        "last_known_price",
+        "lag_24_hours_ago",
+        "lag_168_hours_ago",
+        "rolling_24_mean",
+        "rolling_24_std",
+        "rolling_24_min",
+        "rolling_24_max",
+        "rolling_168_mean",
+        "rolling_168_std",
+        "rolling_168_min",
+        "rolling_168_max",
+        "hour",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "month_sin",
+        "month_cos",
+        "utc_offset_minutes",
+        "zone"
+    ],
+    "training_observations": 54864,
+    "validation_observations": 11733,
+    "test_observations": 11811,
+    "validation_comparison": [
+        {
+            "model": "Ridge Regression",
+            "model_type": "Machine Learning",
+            "split": "validation",
+            "MAE": 33.982622830866376,
+            "RMSE": 49.833964140718884,
+            "R2": 0.5874145761507074,
+            "WAPE_percent": 35.05242320534451,
+            "initial_training_seconds": 0.4949726000195369
+        },
+        {
+            "model": "Random Forest",
+            "model_type": "Machine Learning",
+            "split": "validation",
+            "MAE": 35.082287837534615,
+            "RMSE": 49.82707431066932,
+            "R2": 0.5875286528449627,
+            "WAPE_percent": 36.18670655332764,
+            "initial_training_seconds": 14.782057099975646
+        },
+        {
+            "model": "HistGradientBoosting",
+            "model_type": "Machine Learning",
+            "split": "validation",
+            "MAE": 35.23789027478596,
+            "RMSE": 51.80119071441205,
+            "R2": 0.5541975043220551,
+            "WAPE_percent": 36.347207480800584,
+            "initial_training_seconds": 4.179721700027585
+        },
+        {
+            "model": "Persistence",
+            "model_type": "Baseline",
+            "split": "validation",
+            "MAE": 50.29166176595926,
+            "RMSE": 71.8839374231673,
+            "R2": 0.14152683323787374,
+            "WAPE_percent": 51.87488383972699,
+            "initial_training_seconds": 0.0
+        },
+        {
+            "model": "168-hour Naive",
+            "model_type": "Baseline",
+            "split": "validation",
+            "MAE": 51.613138157334014,
+            "RMSE": 71.02442412584527,
+            "R2": 0.1619335553288611,
+            "WAPE_percent": 53.23796137370314,
+            "initial_training_seconds": 0.0
+        }
+    ],
+    "selected_model": "Ridge Regression",
+    "selection_metric": "Validation MAE",
+    "selected_model_validation_metrics": {
+        "model": "Ridge Regression",
+        "model_type": "Machine Learning",
+        "split": "validation",
+        "MAE": 33.982622830866376,
+        "RMSE": 49.833964140718884,
+        "R2": 0.5874145761507074,
+        "WAPE_percent": 35.05242320534451,
+        "initial_training_seconds": 0.4949726000195369
+    },
+    "final_refit_seconds": 0.32579630007967353,
+    "test_metrics": [
+        {
+            "model": "Ridge Regression",
+            "model_type": "Selected Machine Learning",
+            "split": "test",
+            "MAE": 48.064637340016084,
+            "RMSE": 64.21731689676044,
+            "R2": 0.5499101826715009,
+            "WAPE_percent": 43.88844975815955,
+            "initial_training_seconds": 0.4949726000195369
+        },
+        {
+            "model": "Persistence",
+            "model_type": "Baseline",
+            "split": "test",
+            "MAE": 58.62526204385742,
+            "RMSE": 80.28484777078147,
+            "R2": 0.2965033203021462,
+            "WAPE_percent": 53.531494465862814,
+            "initial_training_seconds": 0.0
+        },
+        {
+            "model": "168-hour Naive",
+            "model_type": "Baseline",
+            "split": "test",
+            "MAE": 73.03850838201676,
+            "RMSE": 100.48615909107055,
+            "R2": -0.10206540169214917,
+            "WAPE_percent": 66.69241843766682,
+            "initial_training_seconds": 0.0
+        }
+    ],
+    "test_per_market_metrics": [
+        {
+            "zone": "EE",
+            "model": "Ridge Regression",
+            "MAE": 45.88930941706391,
+            "RMSE": 60.920960893896066,
+            "R2": 0.4091853506858779,
+            "WAPE_percent": 53.643352462130125
+        },
+        {
+            "zone": "LT",
+            "model": "Ridge Regression",
+            "MAE": 50.33827857040588,
+            "RMSE": 68.15196702554933,
+            "R2": 0.5840976603170622,
+            "WAPE_percent": 40.33881420265231
+        },
+        {
+            "zone": "LV",
+            "model": "Ridge Regression",
+            "MAE": 47.96632403257847,
+            "RMSE": 63.368267157700366,
+            "R2": 0.5613324811281437,
+            "WAPE_percent": 40.57635771753641
+        }
+    ],
+    "test_prediction_metrics": {
+        "MAE": 48.064637340016084,
+        "RMSE": 64.21731689676044,
+        "R2": 0.5499101826715009,
+        "WAPE_percent": 43.88844975815955
+    },
+    "model_file": "models\\best_day_ahead_model.joblib",
+    "prediction_file": "reports\\forecasting\\test_predictions.csv",
+    "methodology": [
+        "Chronological train/validation/test split.",
+        "Validation MAE selects the machine learning model.",
+        "Selected model refitted on training plus validation.",
+        "Test data evaluated only after model selection.",
+        "Baseline predictions evaluated independently.",
+        "Negative and zero electricity prices retained.",
+        "MAPE not used because electricity prices may be zero or negative."
+    ]
+}

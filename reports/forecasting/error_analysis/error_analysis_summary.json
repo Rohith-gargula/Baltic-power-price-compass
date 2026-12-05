@@ -1,0 +1,985 @@
+{
+    "project": "Baltic Power Price Compass",
+    "analysis": "Deep test-set error analysis",
+    "test_observations": 11811,
+    "markets": [
+        "EE",
+        "LT",
+        "LV"
+    ],
+    "overall_model_comparison": [
+        {
+            "group": "Overall",
+            "group_value": "All markets",
+            "model": "Ridge Regression",
+            "observations": 11811,
+            "MAE": 48.064637340016084,
+            "RMSE": 64.21731689676044,
+            "R2": 0.5499101826715009,
+            "WAPE_percent": 43.88844975815955,
+            "Mean_Error": -5.00305385378951
+        },
+        {
+            "group": "Overall",
+            "group_value": "All markets",
+            "model": "Persistence",
+            "observations": 11811,
+            "MAE": 58.62526204385742,
+            "RMSE": 80.28484777078147,
+            "R2": 0.2965033203021462,
+            "WAPE_percent": 53.531494465862814,
+            "Mean_Error": -6.485148590297181
+        },
+        {
+            "group": "Overall",
+            "group_value": "All markets",
+            "model": "168-hour Naive",
+            "observations": 11811,
+            "MAE": 73.03850838201676,
+            "RMSE": 100.48615909107055,
+            "R2": -0.10206540169214917,
+            "WAPE_percent": 66.69241843766682,
+            "Mean_Error": 4.584908771484209
+        }
+    ],
+    "market_level_comparison": [
+        {
+            "group": "Market",
+            "group_value": "EE",
+            "model": "Ridge Regression",
+            "observations": 3937,
+            "MAE": 45.88930941706391,
+            "RMSE": 60.920960893896066,
+            "R2": 0.4091853506858779,
+            "WAPE_percent": 53.643352462130125,
+            "Mean_Error": -6.405682897925211
+        },
+        {
+            "group": "Market",
+            "group_value": "EE",
+            "model": "Persistence",
+            "observations": 3937,
+            "MAE": 54.883713487426974,
+            "RMSE": 76.04232480167013,
+            "R2": 0.07948994383152985,
+            "WAPE_percent": 64.15756576937788,
+            "Mean_Error": -1.4150571501142988
+        },
+        {
+            "group": "Market",
+            "group_value": "EE",
+            "model": "168-hour Naive",
+            "observations": 3937,
+            "MAE": 63.71745300990602,
+            "RMSE": 87.67522233735531,
+            "R2": -0.2236902998749104,
+            "WAPE_percent": 74.48396659742748,
+            "Mean_Error": 4.080719456438913
+        },
+        {
+            "group": "Market",
+            "group_value": "LT",
+            "model": "Ridge Regression",
+            "observations": 3937,
+            "MAE": 50.33827857040588,
+            "RMSE": 68.15196702554933,
+            "R2": 0.5840976603170622,
+            "WAPE_percent": 40.33881420265231,
+            "Mean_Error": -2.374903359530463
+        },
+        {
+            "group": "Market",
+            "group_value": "LT",
+            "model": "Persistence",
+            "observations": 3937,
+            "MAE": 61.609479298958604,
+            "RMSE": 84.87233599070758,
+            "R2": 0.3549893512167155,
+            "WAPE_percent": 49.371043451293886,
+            "Mean_Error": -6.779133858267718
+        },
+        {
+            "group": "Market",
+            "group_value": "LT",
+            "model": "168-hour Naive",
+            "observations": 3937,
+            "MAE": 79.44862331724663,
+            "RMSE": 108.10681578095603,
+            "R2": -0.04650359510039226,
+            "WAPE_percent": 63.6665246740296,
+            "Mean_Error": 6.394726949453897
+        },
+        {
+            "group": "Market",
+            "group_value": "LV",
+            "model": "Ridge Regression",
+            "observations": 3937,
+            "MAE": 47.96632403257847,
+            "RMSE": 63.368267157700366,
+            "R2": 0.5613324811281437,
+            "WAPE_percent": 40.57635771753641,
+            "Mean_Error": -6.228575303912858
+        },
+        {
+            "group": "Market",
+            "group_value": "LV",
+            "model": "Persistence",
+            "observations": 3937,
+            "MAE": 59.382593345186685,
+            "RMSE": 79.69455293161766,
+            "R2": 0.3061763599069546,
+            "WAPE_percent": 50.233771262787464,
+            "Mean_Error": -11.261254762509525
+        },
+        {
+            "group": "Market",
+            "group_value": "LV",
+            "model": "168-hour Naive",
+            "observations": 3937,
+            "MAE": 75.94944881889764,
+            "RMSE": 104.49103443083325,
+            "R2": -0.1927512295998277,
+            "WAPE_percent": 64.248242196592,
+            "Mean_Error": 3.2792799085598174
+        }
+    ],
+    "hourly_metrics": [
+        {
+            "hour": 0,
+            "observations": 492,
+            "MAE": 34.09707477987099,
+            "RMSE": 44.625911640186665,
+            "R2": 0.6088760315162336,
+            "WAPE_percent": 33.85152906717443,
+            "Mean_Error": 1.7116225677280559
+        },
+        {
+            "hour": 1,
+            "observations": 492,
+            "MAE": 41.98970815809722,
+            "RMSE": 53.80120614864675,
+            "R2": 0.5036486979745776,
+            "WAPE_percent": 42.76932470784668,
+            "Mean_Error": -1.0282773643063725
+        },
+        {
+            "hour": 2,
+            "observations": 492,
+            "MAE": 40.74207494793337,
+            "RMSE": 53.10458680929711,
+            "R2": 0.5024891256533132,
+            "WAPE_percent": 45.12817592444354,
+            "Mean_Error": -5.715647390574572
+        },
+        {
+            "hour": 3,
+            "observations": 495,
+            "MAE": 40.528711917923,
+            "RMSE": 52.136491438138954,
+            "R2": 0.4713890643214017,
+            "WAPE_percent": 46.90151988953106,
+            "Mean_Error": -8.321448727429813
+        },
+        {
+            "hour": 4,
+            "observations": 492,
+            "MAE": 40.254924602943696,
+            "RMSE": 52.13103690282283,
+            "R2": 0.4819128005216309,
+            "WAPE_percent": 46.31520031515715,
+            "Mean_Error": -9.464824188844084
+        },
+        {
+            "hour": 5,
+            "observations": 492,
+            "MAE": 41.277362392390835,
+            "RMSE": 53.07439229447384,
+            "R2": 0.47073920123340063,
+            "WAPE_percent": 47.539222499427034,
+            "Mean_Error": -10.430860687583035
+        },
+        {
+            "hour": 6,
+            "observations": 492,
+            "MAE": 42.83100571918596,
+            "RMSE": 55.20981335705967,
+            "R2": 0.4696188256534297,
+            "WAPE_percent": 44.04299601203524,
+            "Mean_Error": -7.1605627694995535
+        },
+        {
+            "hour": 7,
+            "observations": 492,
+            "MAE": 45.37853997278652,
+            "RMSE": 59.411309388319445,
+            "R2": 0.5403871333800414,
+            "WAPE_percent": 39.316116649424686,
+            "Mean_Error": -0.4267862858449606
+        },
+        {
+            "hour": 8,
+            "observations": 492,
+            "MAE": 48.69843068319954,
+            "RMSE": 64.71149795324446,
+            "R2": 0.5785613764071578,
+            "WAPE_percent": 38.43996132862855,
+            "Mean_Error": 4.15472666572588
+        },
+        {
+            "hour": 9,
+            "observations": 492,
+            "MAE": 49.57681118302537,
+            "RMSE": 66.69390990793657,
+            "R2": 0.5960096487973985,
+            "WAPE_percent": 39.99008617410852,
+            "Mean_Error": 3.249170711151054
+        },
+        {
+            "hour": 10,
+            "observations": 492,
+            "MAE": 48.47857369043521,
+            "RMSE": 65.94029288997905,
+            "R2": 0.5773225467762662,
+            "WAPE_percent": 46.05333887425224,
+            "Mean_Error": -4.4859255165187
+        },
+        {
+            "hour": 11,
+            "observations": 492,
+            "MAE": 47.24970173397694,
+            "RMSE": 64.00274453854034,
+            "R2": 0.5773558779539161,
+            "WAPE_percent": 51.45582592410247,
+            "Mean_Error": -10.155161456382816
+        },
+        {
+            "hour": 12,
+            "observations": 492,
+            "MAE": 45.43696736270577,
+            "RMSE": 60.25669095491475,
+            "R2": 0.6094830008571646,
+            "WAPE_percent": 53.03323443703546,
+            "Mean_Error": -13.070576065342035
+        },
+        {
+            "hour": 13,
+            "observations": 492,
+            "MAE": 45.71565019489621,
+            "RMSE": 59.988308073997885,
+            "R2": 0.6205485541841513,
+            "WAPE_percent": 54.237208594791674,
+            "Mean_Error": -13.743478515886753
+        },
+        {
+            "hour": 14,
+            "observations": 492,
+            "MAE": 46.12774477737956,
+            "RMSE": 61.11384183443487,
+            "R2": 0.6387061252787105,
+            "WAPE_percent": 54.29539107675443,
+            "Mean_Error": -14.255290653599715
+        },
+        {
+            "hour": 15,
+            "observations": 492,
+            "MAE": 46.78235677142469,
+            "RMSE": 61.99577616777012,
+            "R2": 0.6647979938186772,
+            "WAPE_percent": 50.95528663288184,
+            "Mean_Error": -12.311561492417049
+        },
+        {
+            "hour": 16,
+            "observations": 492,
+            "MAE": 47.571886036858324,
+            "RMSE": 65.2457437218833,
+            "R2": 0.679128410368923,
+            "WAPE_percent": 46.32622149124701,
+            "Mean_Error": -8.824482275389904
+        },
+        {
+            "hour": 17,
+            "observations": 492,
+            "MAE": 49.721404615327366,
+            "RMSE": 67.923247322854,
+            "R2": 0.6540818016806665,
+            "WAPE_percent": 43.621683532364294,
+            "Mean_Error": -5.1178173128948
+        },
+        {
+            "hour": 18,
+            "observations": 492,
+            "MAE": 53.764998379060025,
+            "RMSE": 71.34750814687231,
+            "R2": 0.5883092999341739,
+            "WAPE_percent": 39.66298670363245,
+            "Mean_Error": 1.7197601863229768
+        },
+        {
+            "hour": 19,
+            "observations": 492,
+            "MAE": 57.499936859156,
+            "RMSE": 75.3458399871499,
+            "R2": 0.4555493143397902,
+            "WAPE_percent": 37.73074202567728,
+            "Mean_Error": 6.618680197841264
+        },
+        {
+            "hour": 20,
+            "observations": 492,
+            "MAE": 59.97749529473438,
+            "RMSE": 78.12905905607924,
+            "R2": 0.31504891118076417,
+            "WAPE_percent": 37.31374834301599,
+            "Mean_Error": 7.546254023641012
+        },
+        {
+            "hour": 21,
+            "observations": 492,
+            "MAE": 63.50463988159274,
+            "RMSE": 85.46183165703594,
+            "R2": 0.15698340361608265,
+            "WAPE_percent": 40.94554310637047,
+            "Mean_Error": 3.094156307494993
+        },
+        {
+            "hour": 22,
+            "observations": 492,
+            "MAE": 59.40378401331895,
+            "RMSE": 77.62148780995093,
+            "R2": 0.07752008620862205,
+            "WAPE_percent": 43.63178825305404,
+            "Mean_Error": -6.697418873508124
+        },
+        {
+            "hour": 23,
+            "observations": 492,
+            "MAE": 56.98746295693226,
+            "RMSE": 74.06487724058213,
+            "R2": 0.06525296215773124,
+            "WAPE_percent": 49.37512136131023,
+            "Mean_Error": -16.937309459748008
+        }
+    ],
+    "monthly_metrics": [
+        {
+            "month": 6,
+            "observations": 432,
+            "MAE": 39.11147350149263,
+            "RMSE": 59.54254478937388,
+            "R2": 0.23595540042685037,
+            "WAPE_percent": 46.34972306638547,
+            "Mean_Error": -7.259384158688321
+        },
+        {
+            "month": 7,
+            "observations": 2232,
+            "MAE": 38.667891190079686,
+            "RMSE": 49.87597443012243,
+            "R2": 0.25856111399891013,
+            "WAPE_percent": 59.56697095647074,
+            "Mean_Error": -14.741314928267347
+        },
+        {
+            "month": 8,
+            "observations": 2232,
+            "MAE": 35.806138829777545,
+            "RMSE": 47.48232437904273,
+            "R2": 0.48891364277450944,
+            "WAPE_percent": 49.160294373247595,
+            "Mean_Error": -8.95611158001616
+        },
+        {
+            "month": 9,
+            "observations": 2160,
+            "MAE": 52.32970207049567,
+            "RMSE": 66.20933489808849,
+            "R2": 0.28534315339426375,
+            "WAPE_percent": 53.7199839600077,
+            "Mean_Error": -14.717476079123225
+        },
+        {
+            "month": 10,
+            "observations": 2235,
+            "MAE": 56.51762755636096,
+            "RMSE": 71.03073534981513,
+            "R2": 0.34254411431780285,
+            "WAPE_percent": 55.046096993246294,
+            "Mean_Error": -9.468398500983065
+        },
+        {
+            "month": 11,
+            "observations": 2160,
+            "MAE": 58.6551035566089,
+            "RMSE": 78.61160054383646,
+            "R2": 0.452953166925285,
+            "WAPE_percent": 28.958179639335068,
+            "Mean_Error": 20.77517604808506
+        },
+        {
+            "month": 12,
+            "observations": 360,
+            "MAE": 51.45878423042015,
+            "RMSE": 83.28932204375427,
+            "R2": 0.4140545302389623,
+            "WAPE_percent": 25.665425497959447,
+            "Mean_Error": 13.930221035205017
+        }
+    ],
+    "high_price_thresholds_from_training_data": {
+        "EE": 301.92,
+        "LT": 312.5339,
+        "LV": 312.4639
+    },
+    "high_price_event_analysis": [
+        {
+            "category": "High-price event",
+            "observations": 420,
+            "MAE": 129.87269387431527,
+            "RMSE": 152.00288282628773,
+            "R2": -3.1206317819899985,
+            "WAPE_percent": 33.66488550439179,
+            "Mean_Error": 128.68904925511214,
+            "actual_mean": 385.7808869047619,
+            "actual_min": 304.72999999999996,
+            "actual_max": 708.4074999999999
+        },
+        {
+            "category": "Other prices",
+            "observations": 11391,
+            "MAE": 45.04827497109275,
+            "RMSE": 58.51504772081106,
+            "R2": 0.4629443441147102,
+            "WAPE_percent": 45.35249150932911,
+            "Mean_Error": -9.932444013190677,
+            "actual_mean": 99.3288190237907,
+            "actual_min": -0.2225,
+            "actual_max": 311.36
+        }
+    ],
+    "high_price_event_by_market": [
+        {
+            "group": "High-price event market",
+            "group_value": "EE",
+            "model": "Ridge Regression",
+            "observations": 64,
+            "MAE": 167.60468657184543,
+            "RMSE": 184.06175249088065,
+            "R2": -18.453681342571254,
+            "WAPE_percent": 47.86913443605199,
+            "Mean_Error": 166.0037762669784
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "EE",
+            "model": "Persistence",
+            "observations": 64,
+            "MAE": 189.77519531250002,
+            "RMSE": 205.2391841378405,
+            "R2": -23.18773776308026,
+            "WAPE_percent": 54.2011952222349,
+            "Mean_Error": 189.77519531250002
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "EE",
+            "model": "168-hour Naive",
+            "observations": 64,
+            "MAE": 197.26382812499997,
+            "RMSE": 229.44992850599508,
+            "R2": -29.230863037835054,
+            "WAPE_percent": 56.340003976190154,
+            "Mean_Error": 195.538515625
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "LT",
+            "model": "Ridge Regression",
+            "observations": 211,
+            "MAE": 126.85888301655974,
+            "RMSE": 152.52334670704266,
+            "R2": -2.2122897888449127,
+            "WAPE_percent": 31.943013002099676,
+            "Mean_Error": 125.09583193540911
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "LT",
+            "model": "Persistence",
+            "observations": 211,
+            "MAE": 152.41021327014218,
+            "RMSE": 184.32438631709311,
+            "R2": -3.6914561159468624,
+            "WAPE_percent": 38.37682713559306,
+            "Mean_Error": 152.1666587677725
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "LT",
+            "model": "168-hour Naive",
+            "observations": 211,
+            "MAE": 155.22223933649286,
+            "RMSE": 187.90825477611023,
+            "R2": -3.8756641551857998,
+            "WAPE_percent": 39.08489410783621,
+            "Mean_Error": 152.384490521327
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "LV",
+            "model": "Ridge Regression",
+            "observations": 145,
+            "MAE": 117.60418738013932,
+            "RMSE": 134.60640200199433,
+            "R2": -3.3295726532496124,
+            "WAPE_percent": 30.54775560519614,
+            "Mean_Error": 117.44785150130453
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "LV",
+            "model": "Persistence",
+            "observations": 145,
+            "MAE": 134.1626551724138,
+            "RMSE": 155.00944462688227,
+            "R2": -4.741560172959607,
+            "WAPE_percent": 34.84882717911813,
+            "Mean_Error": 133.80824137931035
+        },
+        {
+            "group": "High-price event market",
+            "group_value": "LV",
+            "model": "168-hour Naive",
+            "observations": 145,
+            "MAE": 159.74175862068967,
+            "RMSE": 196.0727734800842,
+            "R2": -8.18645991337616,
+            "WAPE_percent": 41.49301407539117,
+            "Mean_Error": 158.51348275862068
+        }
+    ],
+    "negative_price_analysis": [
+        {
+            "category": "Negative prices",
+            "observations": 31,
+            "MAE": 31.72619735252693,
+            "RMSE": 35.186633144640886,
+            "R2": -200563.83624646786,
+            "WAPE_percent": 43326.525018869375,
+            "Mean_Error": -28.07864339786065
+        },
+        {
+            "category": "Zero or positive prices",
+            "observations": 11780,
+            "MAE": 48.107633234720005,
+            "RMSE": 64.27641796868973,
+            "R2": 0.5487081805417032,
+            "WAPE_percent": 43.81249093476038,
+            "Mean_Error": -4.942328618147217
+        }
+    ],
+    "prediction_bias": [
+        {
+            "zone": "EE",
+            "observations": 3937,
+            "mean_error_actual_minus_predicted": -6.405682897925211,
+            "median_error": -13.422473237185333,
+            "underprediction_count": 1515,
+            "overprediction_count": 2422,
+            "exact_prediction_count": 0,
+            "underprediction_percentage": 38.48107696215393
+        },
+        {
+            "zone": "LT",
+            "observations": 3937,
+            "mean_error_actual_minus_predicted": -2.374903359530463,
+            "median_error": -9.495751486539195,
+            "underprediction_count": 1682,
+            "overprediction_count": 2255,
+            "exact_prediction_count": 0,
+            "underprediction_percentage": 42.72288544577089
+        },
+        {
+            "zone": "LV",
+            "observations": 3937,
+            "mean_error_actual_minus_predicted": -6.228575303912858,
+            "median_error": -11.525282158417639,
+            "underprediction_count": 1603,
+            "overprediction_count": 2334,
+            "exact_prediction_count": 0,
+            "underprediction_percentage": 40.716281432562866
+        }
+    ],
+    "largest_error_rows": [
+        {
+            "delivery_date": "2026-06-30 00:00:00",
+            "target_timestamp_local": "2026-06-30T21:00:00+03:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 563.0374999999999,
+            "predicted_price_eur_mwh": 134.50751928368265,
+            "prediction_error": 428.52998071631725,
+            "absolute_error": 428.52998071631725,
+            "baseline_persistence": 93.63499999999999,
+            "baseline_seasonal_naive": 211.8,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-06-30 00:00:00",
+            "target_timestamp_local": "2026-06-30T21:00:00+03:00",
+            "zone": "LV",
+            "target_price_eur_mwh": 563.0374999999999,
+            "predicted_price_eur_mwh": 134.78423163233884,
+            "prediction_error": 428.25326836766106,
+            "absolute_error": 428.25326836766106,
+            "baseline_persistence": 93.63499999999999,
+            "baseline_seasonal_naive": 211.8,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T18:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 708.4074999999999,
+            "predicted_price_eur_mwh": 293.2169027805751,
+            "prediction_error": 415.19059721942483,
+            "absolute_error": 415.19059721942483,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 395.27750000000003,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T19:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 673.9325,
+            "predicted_price_eur_mwh": 279.4503245687862,
+            "prediction_error": 394.4821754312138,
+            "absolute_error": 394.4821754312138,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 351.2225000000001,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T17:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 674.0350000000001,
+            "predicted_price_eur_mwh": 289.77716380521895,
+            "prediction_error": 384.25783619478113,
+            "absolute_error": 384.25783619478113,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 403.075,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T16:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 673.1775,
+            "predicted_price_eur_mwh": 299.8689077001259,
+            "prediction_error": 373.30859229987414,
+            "absolute_error": 373.30859229987414,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 365.885,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T09:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 668.1825,
+            "predicted_price_eur_mwh": 298.4367913032965,
+            "prediction_error": 369.7457086967035,
+            "absolute_error": 369.7457086967035,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 429.5075,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T10:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 661.83,
+            "predicted_price_eur_mwh": 296.4656200368703,
+            "prediction_error": 365.36437996312975,
+            "absolute_error": 365.36437996312975,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 395.56,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T11:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 643.385,
+            "predicted_price_eur_mwh": 287.49188269019703,
+            "prediction_error": 355.89311730980296,
+            "absolute_error": 355.89311730980296,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 381.7925,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T15:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 633.24,
+            "predicted_price_eur_mwh": 286.84737879475597,
+            "prediction_error": 346.39262120524404,
+            "absolute_error": 346.39262120524404,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 377.335,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T20:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 600.8625000000001,
+            "predicted_price_eur_mwh": 257.8236516288331,
+            "prediction_error": 343.038848371167,
+            "absolute_error": 343.038848371167,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 335.2,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-06-30 00:00:00",
+            "target_timestamp_local": "2026-06-30T21:00:00+03:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 414.60249999999996,
+            "predicted_price_eur_mwh": 83.64518726247377,
+            "prediction_error": 330.9573127375262,
+            "absolute_error": 330.9573127375262,
+            "baseline_persistence": 93.63499999999999,
+            "baseline_seasonal_naive": 69.4075,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T08:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 590.6025,
+            "predicted_price_eur_mwh": 271.8511914663253,
+            "prediction_error": 318.75130853367466,
+            "absolute_error": 318.75130853367466,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 359.01,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-10 00:00:00",
+            "target_timestamp_local": "2026-11-10T14:00:00+02:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 501.78999999999996,
+            "predicted_price_eur_mwh": 193.9777083268881,
+            "prediction_error": 307.8122916731119,
+            "absolute_error": 307.8122916731119,
+            "baseline_persistence": 150.39,
+            "baseline_seasonal_naive": 221.825,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T14:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 589.8025,
+            "predicted_price_eur_mwh": 290.7480423108848,
+            "prediction_error": 299.0544576891152,
+            "absolute_error": 299.0544576891152,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 394.83500000000004,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-09-13 00:00:00",
+            "target_timestamp_local": "2026-09-13T21:00:00+03:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 357.535,
+            "predicted_price_eur_mwh": 65.3187139003986,
+            "prediction_error": 292.2162860996014,
+            "absolute_error": 292.2162860996014,
+            "baseline_persistence": 55.4875,
+            "baseline_seasonal_naive": 32.3775,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-02 00:00:00",
+            "target_timestamp_local": "2026-11-02T13:00:00+02:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 402.90000000000003,
+            "predicted_price_eur_mwh": 111.67473408210033,
+            "prediction_error": 291.2252659178997,
+            "absolute_error": 291.2252659178997,
+            "baseline_persistence": 124.63,
+            "baseline_seasonal_naive": 11.07,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-10 00:00:00",
+            "target_timestamp_local": "2026-11-10T15:00:00+02:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 475.3775,
+            "predicted_price_eur_mwh": 191.39156188018322,
+            "prediction_error": 283.98593811981675,
+            "absolute_error": 283.98593811981675,
+            "baseline_persistence": 150.39,
+            "baseline_seasonal_naive": 198.225,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-12-04 00:00:00",
+            "target_timestamp_local": "2026-12-04T12:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 575.3725000000001,
+            "predicted_price_eur_mwh": 292.6654328076793,
+            "prediction_error": 282.7070671923208,
+            "absolute_error": 282.7070671923208,
+            "baseline_persistence": 200.55,
+            "baseline_seasonal_naive": 388.375,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-09 00:00:00",
+            "target_timestamp_local": "2026-11-09T18:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 634.9174999999999,
+            "predicted_price_eur_mwh": 355.9544580346344,
+            "prediction_error": 278.9630419653655,
+            "absolute_error": 278.9630419653655,
+            "baseline_persistence": 276.075,
+            "baseline_seasonal_naive": 408.6375,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-02 00:00:00",
+            "target_timestamp_local": "2026-11-02T17:00:00+02:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 404.92,
+            "predicted_price_eur_mwh": 128.67107142117698,
+            "prediction_error": 276.24892857882304,
+            "absolute_error": 276.24892857882304,
+            "baseline_persistence": 124.63,
+            "baseline_seasonal_naive": 13.5775,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-06 00:00:00",
+            "target_timestamp_local": "2026-11-06T21:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 362.4425,
+            "predicted_price_eur_mwh": 89.54945298994217,
+            "prediction_error": 272.89304701005784,
+            "absolute_error": 272.89304701005784,
+            "baseline_persistence": 59.38,
+            "baseline_seasonal_naive": 202.575,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-06 00:00:00",
+            "target_timestamp_local": "2026-11-06T21:00:00+02:00",
+            "zone": "LV",
+            "target_price_eur_mwh": 362.4425,
+            "predicted_price_eur_mwh": 89.5537969572456,
+            "prediction_error": 272.8887030427544,
+            "absolute_error": 272.8887030427544,
+            "baseline_persistence": 59.38,
+            "baseline_seasonal_naive": 202.575,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-10 00:00:00",
+            "target_timestamp_local": "2026-11-10T11:00:00+02:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 383.95,
+            "predicted_price_eur_mwh": 111.92153142704116,
+            "prediction_error": 272.02846857295884,
+            "absolute_error": 272.02846857295884,
+            "baseline_persistence": 150.39,
+            "baseline_seasonal_naive": 36.1875,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-09 00:00:00",
+            "target_timestamp_local": "2026-11-09T16:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 617.6825,
+            "predicted_price_eur_mwh": 346.5235918525592,
+            "prediction_error": 271.1589081474408,
+            "absolute_error": 271.1589081474408,
+            "baseline_persistence": 276.075,
+            "baseline_seasonal_naive": 396.17,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-06 00:00:00",
+            "target_timestamp_local": "2026-11-06T17:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 436.3775,
+            "predicted_price_eur_mwh": 169.07032384623295,
+            "prediction_error": 267.30717615376705,
+            "absolute_error": 267.30717615376705,
+            "baseline_persistence": 59.38,
+            "baseline_seasonal_naive": 275.9775,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-09 00:00:00",
+            "target_timestamp_local": "2026-11-09T18:00:00+02:00",
+            "zone": "LV",
+            "target_price_eur_mwh": 627.7025,
+            "predicted_price_eur_mwh": 361.09230606814333,
+            "prediction_error": 266.61019393185666,
+            "absolute_error": 266.61019393185666,
+            "baseline_persistence": 276.075,
+            "baseline_seasonal_naive": 408.6375,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-09 00:00:00",
+            "target_timestamp_local": "2026-11-09T16:00:00+02:00",
+            "zone": "LV",
+            "target_price_eur_mwh": 617.6825,
+            "predicted_price_eur_mwh": 351.66143988606814,
+            "prediction_error": 266.02106011393187,
+            "absolute_error": 266.02106011393187,
+            "baseline_persistence": 276.075,
+            "baseline_seasonal_naive": 396.17,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-02 00:00:00",
+            "target_timestamp_local": "2026-11-02T12:00:00+02:00",
+            "zone": "EE",
+            "target_price_eur_mwh": 390.835,
+            "predicted_price_eur_mwh": 129.02653850147206,
+            "prediction_error": 261.8084614985279,
+            "absolute_error": 261.8084614985279,
+            "baseline_persistence": 124.63,
+            "baseline_seasonal_naive": 8.217500000000001,
+            "price_category": "High-price event"
+        },
+        {
+            "delivery_date": "2026-11-06 00:00:00",
+            "target_timestamp_local": "2026-11-06T16:00:00+02:00",
+            "zone": "LT",
+            "target_price_eur_mwh": 437.95,
+            "predicted_price_eur_mwh": 180.25780472801512,
+            "prediction_error": 257.6921952719849,
+            "absolute_error": 257.6921952719849,
+            "baseline_persistence": 59.38,
+            "baseline_seasonal_naive": 265.7175,
+            "price_category": "High-price event"
+        }
+    ],
+    "error_definition": "Actual price minus predicted price. Positive means underprediction; negative means overprediction.",
+    "high_price_definition": "Actual test price at or above the market-specific 99th percentile calculated using training observations only.",
+    "methodological_notes": [
+        "The original trained model was not modified.",
+        "The original test predictions were not regenerated.",
+        "High-price thresholds use training data only.",
+        "Negative electricity prices are analysed separately.",
+        "MAPE is not used.",
+        "Test results remain the original final evaluation."
+    ]
+}

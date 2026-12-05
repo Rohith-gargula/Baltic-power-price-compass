@@ -42,4 +42,8 @@ scripts/1[0-9]_*.py
 scripts/2[0-9]_*.py
 README_backup_*.md
 *.bak
-ersrohitDownloadsBaltic-Power-Price-Compass
+
+# Include completed machine learning workflow scripts
+!scripts/25_build_day_ahead_dataset.py
+!scripts/26_train_compare_models.py
+!scripts/27_deep_error_analysis.py
