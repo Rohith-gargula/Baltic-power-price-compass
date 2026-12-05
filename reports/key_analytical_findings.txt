@@ -1,0 +1,13 @@
+BALTIC POWER PRICE COMPASS - KEY FINDINGS
+============================================================
+
+Highest average electricity price: Lithuania (94.71 EUR/MWh).
+Lowest average electricity price: Estonia (85.29 EUR/MWh).
+Highest average rolling volatility: Lithuania.
+Highest negative-price observation share: Lithuania (1.67%).
+Strongest absolute Pearson weather association: shortwave_radiation (-0.278).
+Kruskal-Wallis p-value: 6.71721e-62.
+Kruskal-Wallis epsilon-squared: 0.003542.
+
+These findings are descriptive and apply to the observed dataset period.
+They do not establish causal relationships or forecasting performance.

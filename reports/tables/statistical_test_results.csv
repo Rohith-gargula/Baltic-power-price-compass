@@ -1,0 +1,7 @@
+measure,result
+Kruskal-Wallis H statistic,281.7112
+p-value,6.71721e-62
+Total observations,"78,981"
+Number of market groups,3
+Epsilon-squared effect size,0.003542
+Interpretation,Statistically significant (p < 0.001)

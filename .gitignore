@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed data
+data/processed/*
+!data/processed/.gitkeep
+
+# External data
+data/external/*
+!data/external/.gitkeep
+
+# Trained models
+models/*
+!models/.gitkeep
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Portfolio publishing rules
+notebooks/*.ipynb
+!notebooks/02_eda_price_compass_portfolio_executed.ipynb
+scripts/1[0-9]_*.py
+scripts/2[0-9]_*.py
+README_backup_*.md
+*.bak
+ersrohitDownloadsBaltic-Power-Price-Compass
